@@ -24,6 +24,8 @@ The 6x5 and ER FULCRUM bayonets are incompatible with suppressors.
 
 The SKS bayonet allows for the attachment of a suppressor.
 
+A new questline from Jaeger has also been added.
+
 Installation:
 1. Download the latest version of the mod.
 2. Open the zip file and extract it to your SPT folder.
