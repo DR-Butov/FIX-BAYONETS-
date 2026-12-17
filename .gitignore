@@ -1,0 +1,30 @@
+# Build output
+bin/
+obj/
+dist/
+*.user
+.vs/
+
+# Game files, decompiled code, bundles: never commit
+decomp/
+libs/
+*.bundle
+*.dll
+
+# Third-party assets
+*.blend
+*.blend1
+*.fbx
+*.png
+*.jpg
+*.wav
+*.ogg
+
+__pycache__/
+.superpowers/
+
+# Extracted from the user's game files: never commit
+assets_private/
+src/server/bundles/
+# Our own drawing (tools/make_slot_icon.py), shipped with the plugin
+!src/client/slot_bayonet.png
