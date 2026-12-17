@@ -1,0 +1,10 @@
+{
+  "manifest": [
+    {
+      "key": "fixbayonets_sks_needle.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    }
+  ]
+}

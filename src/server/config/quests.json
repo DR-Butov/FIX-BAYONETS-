@@ -1,0 +1,1330 @@
+[
+  {
+    "QuestName": "Fix Bayonets 1",
+    "_id": "666978626179710000010000",
+    "acceptPlayerMessage": "666978626179710000010000 acceptPlayerMessage",
+    "acceptanceAndFinishingSource": "eft",
+    "arenaLocations": [],
+    "canShowNotificationsInGame": true,
+    "changeQuestMessageText": "666978626179710000010000 changeQuestMessageText",
+    "completePlayerMessage": "666978626179710000010000 completePlayerMessage",
+    "conditions": {
+      "AvailableForFinish": [
+        {
+          "baseAccuracy": {
+            "compareMethod": ">=",
+            "value": 0
+          },
+          "conditionType": "WeaponAssembly",
+          "containsItems": [
+            "6669786261796f6e6574736b"
+          ],
+          "durability": {
+            "compareMethod": ">=",
+            "value": 0
+          },
+          "dynamicLocale": false,
+          "effectiveDistance": {
+            "compareMethod": ">=",
+            "value": 0
+          },
+          "emptyTacticalSlot": {
+            "compareMethod": ">=",
+            "value": 0
+          },
+          "ergonomics": {
+            "compareMethod": ">=",
+            "value": 0
+          },
+          "globalQuestCounterId": "",
+          "hasItemFromCategory": [],
+          "height": {
+            "compareMethod": ">=",
+            "value": 0
+          },
+          "id": "666978626179710000011000",
+          "index": 0,
+          "isEncoded": false,
+          "magazineCapacity": {
+            "compareMethod": ">=",
+            "value": 0
+          },
+          "maxDurability": 100,
+          "minDurability": 0,
+          "muzzleVelocity": {
+            "compareMethod": ">=",
+            "value": 0
+          },
+          "onlyFoundInRaid": true,
+          "parentId": "",
+          "recoil": {
+            "compareMethod": ">=",
+            "value": 0
+          },
+          "target": [
+            "574d967124597745970e7c94",
+            "587e02ff24597743df3deaeb"
+          ],
+          "value": 1,
+          "visibilityConditions": [],
+          "weight": {
+            "compareMethod": ">=",
+            "value": 0
+          },
+          "width": {
+            "compareMethod": ">=",
+            "value": 0
+          }
+        }
+      ],
+      "AvailableForStart": [
+        {
+          "availableAfter": 0,
+          "conditionType": "Quest",
+          "dispersion": 0,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "666978626179710000012001",
+          "index": 0,
+          "parentId": "",
+          "status": [
+            4
+          ],
+          "target": "5d24b81486f77439c92d6ba8",
+          "visibilityConditions": []
+        }
+      ],
+      "Fail": []
+    },
+    "declinePlayerMessage": "666978626179710000010000 declinePlayerMessage",
+    "description": "666978626179710000010000 description",
+    "failMessageText": "666978626179710000010000 failMessageText",
+    "gameModes": [],
+    "image": "/files/quest/icon/5bc9fab686f7742a90020769.jpg",
+    "instantComplete": false,
+    "isKey": false,
+    "location": "any",
+    "name": "666978626179710000010000 name",
+    "note": "666978626179710000010000 note",
+    "progressSource": "eft",
+    "rankingModes": [],
+    "restartable": false,
+    "rewards": {
+      "Fail": [],
+      "Started": [],
+      "Success": [
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000013001",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Experience",
+          "value": 5000
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000013002",
+          "isHidden": false,
+          "unknown": false,
+          "type": "TraderStanding",
+          "target": "5c0647fdd443bc2504c2d371",
+          "value": 0.01
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000013003",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Item",
+          "findInRaid": false,
+          "isEncoded": false,
+          "items": [
+            {
+              "_id": "666978626179710000014001",
+              "_tpl": "5449016a4bdc2d6f028b456f",
+              "upd": {
+                "StackObjectsCount": 80000
+              }
+            }
+          ],
+          "target": "666978626179710000014001",
+          "value": 80000
+        }
+      ]
+    },
+    "secretQuest": false,
+    "side": "Pmc",
+    "startedMessageText": "666978626179710000010000 startedMessageText",
+    "status": 0,
+    "successMessageText": "666978626179710000010000 successMessageText",
+    "traderId": "5c0647fdd443bc2504c2d371",
+    "type": "WeaponAssembly"
+  },
+  {
+    "QuestName": "Fix Bayonets 2",
+    "_id": "666978626179710000020000",
+    "acceptPlayerMessage": "666978626179710000020000 acceptPlayerMessage",
+    "acceptanceAndFinishingSource": "eft",
+    "arenaLocations": [],
+    "canShowNotificationsInGame": true,
+    "changeQuestMessageText": "666978626179710000020000 changeQuestMessageText",
+    "completePlayerMessage": "666978626179710000020000 completePlayerMessage",
+    "conditions": {
+      "AvailableForFinish": [
+        {
+          "completeInSeconds": 0,
+          "conditionType": "CounterCreator",
+          "counter": {
+            "conditions": [
+              {
+                "bodyPart": [],
+                "compareMethod": ">=",
+                "conditionType": "Kills",
+                "daytime": {
+                  "from": 0,
+                  "to": 0
+                },
+                "distance": {
+                  "compareMethod": ">=",
+                  "value": 0
+                },
+                "dynamicLocale": false,
+                "enemyEquipmentExclusive": [],
+                "enemyEquipmentInclusive": [],
+                "enemyHealthEffects": [],
+                "id": "666978626179710000021200",
+                "resetOnSessionEnd": false,
+                "savageRole": [],
+                "target": "Any",
+                "value": 1,
+                "weapon": [
+                  "6669786261796f6e6574736b"
+                ],
+                "weaponCaliber": [],
+                "weaponModsExclusive": [],
+                "weaponModsInclusive": []
+              }
+            ],
+            "id": "666978626179710000021100"
+          },
+          "doNotResetIfCounterCompleted": false,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "666978626179710000021000",
+          "index": 0,
+          "isNecessary": false,
+          "isResetOnConditionFailed": false,
+          "oneSessionOnly": false,
+          "parentId": "",
+          "type": "Elimination",
+          "value": 3,
+          "visibilityConditions": []
+        }
+      ],
+      "AvailableForStart": [
+        {
+          "availableAfter": 0,
+          "conditionType": "Quest",
+          "dispersion": 0,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "666978626179710000022001",
+          "index": 0,
+          "parentId": "",
+          "status": [
+            4
+          ],
+          "target": "666978626179710000010000",
+          "visibilityConditions": []
+        }
+      ],
+      "Fail": []
+    },
+    "declinePlayerMessage": "666978626179710000020000 declinePlayerMessage",
+    "description": "666978626179710000020000 description",
+    "failMessageText": "666978626179710000020000 failMessageText",
+    "gameModes": [],
+    "image": "/files/quest/icon/5bc481ec86f7740c8649a4f1.jpg",
+    "instantComplete": false,
+    "isKey": false,
+    "location": "any",
+    "name": "666978626179710000020000 name",
+    "note": "666978626179710000020000 note",
+    "progressSource": "eft",
+    "rankingModes": [],
+    "restartable": false,
+    "rewards": {
+      "Fail": [],
+      "Started": [
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000023101",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Item",
+          "findInRaid": false,
+          "isEncoded": false,
+          "items": [
+            {
+              "_id": "666978626179710000024001",
+              "_tpl": "574d967124597745970e7c94",
+              "upd": {
+                "FireMode": {
+                  "FireMode": "single"
+                },
+                "Repairable": {
+                  "Durability": 100,
+                  "MaxDurability": 100
+                },
+                "StackObjectsCount": 1
+              }
+            },
+            {
+              "_id": "666978626179710000024002",
+              "_tpl": "574dad8024597745964bf05c",
+              "parentId": "666978626179710000024001",
+              "slotId": "mod_stock"
+            },
+            {
+              "_id": "666978626179710000024003",
+              "_tpl": "634f02331f9f536910079b51",
+              "parentId": "666978626179710000024001",
+              "slotId": "mod_barrel"
+            },
+            {
+              "_id": "666978626179710000024004",
+              "_tpl": "634f04d82e5def262d0b30c6",
+              "parentId": "666978626179710000024003",
+              "slotId": "mod_mount_000"
+            },
+            {
+              "_id": "666978626179710000024005",
+              "_tpl": "634f02d7517ccc8a960fc744",
+              "parentId": "666978626179710000024004",
+              "slotId": "mod_gas_block"
+            },
+            {
+              "_id": "666978626179710000024006",
+              "_tpl": "634f08a21f9f536910079b5a",
+              "parentId": "666978626179710000024005",
+              "slotId": "mod_mount_000"
+            },
+            {
+              "_id": "666978626179710000024007",
+              "_tpl": "574db213245977459a2f3f5d",
+              "parentId": "666978626179710000024004",
+              "slotId": "mod_sight_rear"
+            },
+            {
+              "_id": "666978626179710000024008",
+              "_tpl": "587df3a12459772c28142567",
+              "parentId": "666978626179710000024001",
+              "slotId": "mod_magazine"
+            },
+            {
+              "_id": "666978626179710000024009",
+              "_tpl": "634f05ca517ccc8a960fc748",
+              "parentId": "666978626179710000024001",
+              "slotId": "mod_reciever"
+            }
+          ],
+          "target": "666978626179710000024001",
+          "value": 1
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000023102",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Item",
+          "findInRaid": false,
+          "isEncoded": false,
+          "items": [
+            {
+              "_id": "66697862617971000002400a",
+              "_tpl": "6669786261796f6e6574736b",
+              "upd": {
+                "StackObjectsCount": 1
+              }
+            }
+          ],
+          "target": "66697862617971000002400a",
+          "value": 1
+        }
+      ],
+      "Success": [
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000023003",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Experience",
+          "value": 10000
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000023004",
+          "isHidden": false,
+          "unknown": false,
+          "type": "TraderStanding",
+          "target": "5c0647fdd443bc2504c2d371",
+          "value": 0.02
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000023005",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Item",
+          "findInRaid": false,
+          "isEncoded": false,
+          "items": [
+            {
+              "_id": "66697862617971000002400b",
+              "_tpl": "5449016a4bdc2d6f028b456f",
+              "upd": {
+                "StackObjectsCount": 100000
+              }
+            }
+          ],
+          "target": "66697862617971000002400b",
+          "value": 100000
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000023006",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Item",
+          "findInRaid": true,
+          "isEncoded": false,
+          "items": [
+            {
+              "_id": "66697862617971000002400c",
+              "_tpl": "574d967124597745970e7c94",
+              "upd": {
+                "FireMode": {
+                  "FireMode": "single"
+                },
+                "Repairable": {
+                  "Durability": 100,
+                  "MaxDurability": 100
+                },
+                "StackObjectsCount": 1,
+                "SpawnedInSession": true
+              }
+            },
+            {
+              "_id": "66697862617971000002400d",
+              "_tpl": "574dad8024597745964bf05c",
+              "parentId": "66697862617971000002400c",
+              "slotId": "mod_stock"
+            },
+            {
+              "_id": "66697862617971000002400e",
+              "_tpl": "634f02331f9f536910079b51",
+              "parentId": "66697862617971000002400c",
+              "slotId": "mod_barrel"
+            },
+            {
+              "_id": "66697862617971000002400f",
+              "_tpl": "634f04d82e5def262d0b30c6",
+              "parentId": "66697862617971000002400e",
+              "slotId": "mod_mount_000"
+            },
+            {
+              "_id": "666978626179710000024010",
+              "_tpl": "634f02d7517ccc8a960fc744",
+              "parentId": "66697862617971000002400f",
+              "slotId": "mod_gas_block"
+            },
+            {
+              "_id": "666978626179710000024011",
+              "_tpl": "634f08a21f9f536910079b5a",
+              "parentId": "666978626179710000024010",
+              "slotId": "mod_mount_000"
+            },
+            {
+              "_id": "666978626179710000024012",
+              "_tpl": "574db213245977459a2f3f5d",
+              "parentId": "66697862617971000002400f",
+              "slotId": "mod_sight_rear"
+            },
+            {
+              "_id": "666978626179710000024013",
+              "_tpl": "587df3a12459772c28142567",
+              "parentId": "66697862617971000002400c",
+              "slotId": "mod_magazine"
+            },
+            {
+              "_id": "666978626179710000024014",
+              "_tpl": "634f05ca517ccc8a960fc748",
+              "parentId": "66697862617971000002400c",
+              "slotId": "mod_reciever"
+            }
+          ],
+          "target": "66697862617971000002400c",
+          "value": 1
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000023007",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Item",
+          "findInRaid": true,
+          "isEncoded": false,
+          "items": [
+            {
+              "_id": "666978626179710000024015",
+              "_tpl": "6669786261796f6e6574736b",
+              "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": true
+              }
+            }
+          ],
+          "target": "666978626179710000024015",
+          "value": 1
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000023008",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Skill",
+          "target": "Strength",
+          "value": 200
+        }
+      ]
+    },
+    "secretQuest": false,
+    "side": "Pmc",
+    "startedMessageText": "666978626179710000020000 startedMessageText",
+    "status": 0,
+    "successMessageText": "666978626179710000020000 successMessageText",
+    "traderId": "5c0647fdd443bc2504c2d371",
+    "type": "Elimination"
+  },
+  {
+    "QuestName": "Fix Bayonets 3",
+    "_id": "666978626179710000030000",
+    "acceptPlayerMessage": "666978626179710000030000 acceptPlayerMessage",
+    "acceptanceAndFinishingSource": "eft",
+    "arenaLocations": [],
+    "canShowNotificationsInGame": true,
+    "changeQuestMessageText": "666978626179710000030000 changeQuestMessageText",
+    "completePlayerMessage": "666978626179710000030000 completePlayerMessage",
+    "conditions": {
+      "AvailableForFinish": [
+        {
+          "completeInSeconds": 0,
+          "conditionType": "CounterCreator",
+          "counter": {
+            "conditions": [
+              {
+                "bodyPart": [],
+                "compareMethod": ">=",
+                "conditionType": "Kills",
+                "daytime": {
+                  "from": 21,
+                  "to": 4
+                },
+                "distance": {
+                  "compareMethod": ">=",
+                  "value": 0
+                },
+                "dynamicLocale": false,
+                "enemyEquipmentExclusive": [],
+                "enemyEquipmentInclusive": [],
+                "enemyHealthEffects": [],
+                "id": "666978626179710000031200",
+                "resetOnSessionEnd": false,
+                "savageRole": [],
+                "target": "Any",
+                "value": 1,
+                "weapon": "$bayonets",
+                "weaponCaliber": [],
+                "weaponModsExclusive": [],
+                "weaponModsInclusive": []
+              },
+              {
+                "IncludeNotEquippedItems": false,
+                "conditionType": "Equipment",
+                "dynamicLocale": false,
+                "equipmentExclusive": "$nightVision",
+                "equipmentInclusive": [],
+                "id": "666978626179710000031300"
+              },
+              {
+                "conditionType": "Location",
+                "dynamicLocale": false,
+                "id": "666978626179710000031400",
+                "target": [
+                  "Lighthouse",
+                  "Sandbox",
+                  "Sandbox_high",
+                  "bigmap",
+                  "Interchange",
+                  "laboratory",
+                  "Shoreline",
+                  "Woods",
+                  "RezervBase",
+                  "TarkovStreets",
+                  "Labyrinth"
+                ]
+              }
+            ],
+            "id": "666978626179710000031100"
+          },
+          "doNotResetIfCounterCompleted": false,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "666978626179710000031000",
+          "index": 0,
+          "isNecessary": false,
+          "isResetOnConditionFailed": false,
+          "oneSessionOnly": false,
+          "parentId": "",
+          "type": "Elimination",
+          "value": 5,
+          "visibilityConditions": []
+        }
+      ],
+      "AvailableForStart": [
+        {
+          "availableAfter": 0,
+          "conditionType": "Quest",
+          "dispersion": 0,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "666978626179710000032001",
+          "index": 0,
+          "parentId": "",
+          "status": [
+            4
+          ],
+          "target": "666978626179710000020000",
+          "visibilityConditions": []
+        }
+      ],
+      "Fail": []
+    },
+    "declinePlayerMessage": "666978626179710000030000 declinePlayerMessage",
+    "description": "666978626179710000030000 description",
+    "failMessageText": "666978626179710000030000 failMessageText",
+    "gameModes": [],
+    "image": "/files/quest/icon/5d67b5ca86f7744dcc5e2f88.jpg",
+    "instantComplete": false,
+    "isKey": false,
+    "location": "any",
+    "name": "666978626179710000030000 name",
+    "note": "666978626179710000030000 note",
+    "progressSource": "eft",
+    "rankingModes": [],
+    "restartable": false,
+    "rewards": {
+      "Fail": [],
+      "Started": [],
+      "Success": [
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000033001",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Experience",
+          "value": 15000
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000033002",
+          "isHidden": false,
+          "unknown": false,
+          "type": "TraderStanding",
+          "target": "5c0647fdd443bc2504c2d371",
+          "value": 0.02
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000033003",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Item",
+          "findInRaid": false,
+          "isEncoded": false,
+          "items": [
+            {
+              "_id": "666978626179710000034001",
+              "_tpl": "5449016a4bdc2d6f028b456f",
+              "upd": {
+                "StackObjectsCount": 120000
+              }
+            }
+          ],
+          "target": "666978626179710000034001",
+          "value": 120000
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000033004",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Skill",
+          "target": "CovertMovement",
+          "value": 300
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000033005",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Item",
+          "findInRaid": true,
+          "isEncoded": false,
+          "items": [
+            {
+              "_id": "666978626179710000034002",
+              "_tpl": "5c0696830db834001d23f5da",
+              "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": true
+              }
+            }
+          ],
+          "target": "666978626179710000034002",
+          "value": 1
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000033006",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Item",
+          "findInRaid": true,
+          "isEncoded": false,
+          "items": [
+            {
+              "_id": "666978626179710000034003",
+              "_tpl": "67586af7036d7f3da60c3612",
+              "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": true
+              }
+            }
+          ],
+          "target": "666978626179710000034003",
+          "value": 1
+        }
+      ]
+    },
+    "secretQuest": false,
+    "side": "Pmc",
+    "startedMessageText": "666978626179710000030000 startedMessageText",
+    "status": 0,
+    "successMessageText": "666978626179710000030000 successMessageText",
+    "traderId": "5c0647fdd443bc2504c2d371",
+    "type": "Elimination"
+  },
+  {
+    "QuestName": "Fix Bayonets 4",
+    "_id": "666978626179710000040000",
+    "acceptPlayerMessage": "666978626179710000040000 acceptPlayerMessage",
+    "acceptanceAndFinishingSource": "eft",
+    "arenaLocations": [],
+    "canShowNotificationsInGame": true,
+    "changeQuestMessageText": "666978626179710000040000 changeQuestMessageText",
+    "completePlayerMessage": "666978626179710000040000 completePlayerMessage",
+    "conditions": {
+      "AvailableForFinish": [
+        {
+          "completeInSeconds": 0,
+          "conditionType": "CounterCreator",
+          "counter": {
+            "conditions": [
+              {
+                "bodyPart": [],
+                "compareMethod": ">=",
+                "conditionType": "Kills",
+                "daytime": {
+                  "from": 0,
+                  "to": 0
+                },
+                "distance": {
+                  "compareMethod": ">=",
+                  "value": 0
+                },
+                "dynamicLocale": false,
+                "enemyEquipmentExclusive": [],
+                "enemyEquipmentInclusive": [],
+                "enemyHealthEffects": [],
+                "id": "666978626179710000041200",
+                "resetOnSessionEnd": false,
+                "savageRole": [],
+                "target": "AnyPmc",
+                "value": 1,
+                "weapon": "$bayonets",
+                "weaponCaliber": [],
+                "weaponModsExclusive": [],
+                "weaponModsInclusive": []
+              },
+              {
+                "conditionType": "Location",
+                "dynamicLocale": false,
+                "id": "666978626179710000041400",
+                "target": [
+                  "Lighthouse",
+                  "Sandbox",
+                  "Sandbox_high",
+                  "bigmap",
+                  "Interchange",
+                  "laboratory",
+                  "Shoreline",
+                  "Woods",
+                  "RezervBase",
+                  "TarkovStreets",
+                  "Labyrinth"
+                ]
+              }
+            ],
+            "id": "666978626179710000041100"
+          },
+          "doNotResetIfCounterCompleted": false,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "666978626179710000041000",
+          "index": 0,
+          "isNecessary": false,
+          "isResetOnConditionFailed": false,
+          "oneSessionOnly": true,
+          "parentId": "",
+          "type": "Elimination",
+          "value": 3,
+          "visibilityConditions": []
+        }
+      ],
+      "AvailableForStart": [
+        {
+          "availableAfter": 0,
+          "conditionType": "Quest",
+          "dispersion": 0,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "666978626179710000042001",
+          "index": 0,
+          "parentId": "",
+          "status": [
+            4
+          ],
+          "target": "666978626179710000030000",
+          "visibilityConditions": []
+        }
+      ],
+      "Fail": []
+    },
+    "declinePlayerMessage": "666978626179710000040000 declinePlayerMessage",
+    "description": "666978626179710000040000 description",
+    "failMessageText": "666978626179710000040000 failMessageText",
+    "gameModes": [],
+    "image": "/files/quest/icon/5d67bb8486f7744dcc5e2fb1.jpg",
+    "instantComplete": false,
+    "isKey": false,
+    "location": "any",
+    "name": "666978626179710000040000 name",
+    "note": "666978626179710000040000 note",
+    "progressSource": "eft",
+    "rankingModes": [],
+    "restartable": false,
+    "rewards": {
+      "Fail": [],
+      "Started": [],
+      "Success": [
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000043001",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Experience",
+          "value": 20000
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000043002",
+          "isHidden": false,
+          "unknown": false,
+          "type": "TraderStanding",
+          "target": "5c0647fdd443bc2504c2d371",
+          "value": 0.03
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000043003",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Item",
+          "findInRaid": false,
+          "isEncoded": false,
+          "items": [
+            {
+              "_id": "666978626179710000044001",
+              "_tpl": "5449016a4bdc2d6f028b456f",
+              "upd": {
+                "StackObjectsCount": 150000
+              }
+            }
+          ],
+          "target": "666978626179710000044001",
+          "value": 150000
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000043004",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Skill",
+          "target": "Melee",
+          "value": 300
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000043005",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Item",
+          "findInRaid": true,
+          "isEncoded": false,
+          "items": [
+            {
+              "_id": "666978626179710000044002",
+              "_tpl": "62a091170b9d3c46de5b6cf2",
+              "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": true
+              }
+            }
+          ],
+          "target": "666978626179710000044002",
+          "value": 1
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000043006",
+          "isHidden": false,
+          "unknown": true,
+          "type": "Item",
+          "findInRaid": true,
+          "isEncoded": false,
+          "items": [
+            {
+              "_id": "666978626179710000044003",
+              "_tpl": "5755383e24597772cb798966",
+              "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": true
+              }
+            },
+            {
+              "_id": "666978626179710000044004",
+              "_tpl": "5755383e24597772cb798966",
+              "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": true
+              }
+            }
+          ],
+          "target": "666978626179710000044004",
+          "value": 2
+        }
+      ]
+    },
+    "secretQuest": false,
+    "side": "Pmc",
+    "startedMessageText": "666978626179710000040000 startedMessageText",
+    "status": 0,
+    "successMessageText": "666978626179710000040000 successMessageText",
+    "traderId": "5c0647fdd443bc2504c2d371",
+    "type": "Elimination"
+  },
+  {
+    "QuestName": "Fix Bayonets 5",
+    "_id": "666978626179710000050000",
+    "acceptPlayerMessage": "666978626179710000050000 acceptPlayerMessage",
+    "acceptanceAndFinishingSource": "eft",
+    "arenaLocations": [],
+    "canShowNotificationsInGame": true,
+    "changeQuestMessageText": "666978626179710000050000 changeQuestMessageText",
+    "completePlayerMessage": "666978626179710000050000 completePlayerMessage",
+    "conditions": {
+      "AvailableForFinish": [
+        {
+          "completeInSeconds": 0,
+          "conditionType": "CounterCreator",
+          "counter": {
+            "conditions": [
+              {
+                "bodyPart": [],
+                "compareMethod": ">=",
+                "conditionType": "Kills",
+                "daytime": {
+                  "from": 0,
+                  "to": 0
+                },
+                "distance": {
+                  "compareMethod": ">=",
+                  "value": 0
+                },
+                "dynamicLocale": false,
+                "enemyEquipmentExclusive": [],
+                "enemyEquipmentInclusive": [],
+                "enemyHealthEffects": [],
+                "id": "666978626179710000051200",
+                "resetOnSessionEnd": false,
+                "savageRole": [
+                  "bossBoar",
+                  "bossBully",
+                  "bossGluhar",
+                  "bossKilla",
+                  "bossKillaAgro",
+                  "bossKnight",
+                  "bossKojaniy",
+                  "bossKolontay",
+                  "bossPartisan",
+                  "bossSanitar",
+                  "bossTagilla",
+                  "bossTagillaAgro",
+                  "bossZryachiy",
+                  "followerBigPipe",
+                  "followerBirdEye"
+                ],
+                "target": "Savage",
+                "value": 1,
+                "weapon": "$bayonets",
+                "weaponCaliber": [],
+                "weaponModsExclusive": [],
+                "weaponModsInclusive": []
+              }
+            ],
+            "id": "666978626179710000051100"
+          },
+          "doNotResetIfCounterCompleted": false,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "666978626179710000051000",
+          "index": 0,
+          "isNecessary": false,
+          "isResetOnConditionFailed": false,
+          "oneSessionOnly": false,
+          "parentId": "",
+          "type": "Elimination",
+          "value": 1,
+          "visibilityConditions": []
+        }
+      ],
+      "AvailableForStart": [
+        {
+          "availableAfter": 0,
+          "conditionType": "Quest",
+          "dispersion": 0,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "666978626179710000052001",
+          "index": 0,
+          "parentId": "",
+          "status": [
+            4
+          ],
+          "target": "666978626179710000040000",
+          "visibilityConditions": []
+        }
+      ],
+      "Fail": []
+    },
+    "declinePlayerMessage": "666978626179710000050000 declinePlayerMessage",
+    "description": "666978626179710000050000 description",
+    "failMessageText": "666978626179710000050000 failMessageText",
+    "gameModes": [],
+    "image": "/files/quest/icon/63a93845813bba58a50c9e95.jpg",
+    "instantComplete": false,
+    "isKey": false,
+    "location": "any",
+    "name": "666978626179710000050000 name",
+    "note": "666978626179710000050000 note",
+    "progressSource": "eft",
+    "rankingModes": [],
+    "restartable": false,
+    "rewards": {
+      "Fail": [],
+      "Started": [],
+      "Success": [
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000053001",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Experience",
+          "value": 25000
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000053002",
+          "isHidden": false,
+          "unknown": false,
+          "type": "TraderStanding",
+          "target": "5c0647fdd443bc2504c2d371",
+          "value": 0.05
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000053003",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Item",
+          "findInRaid": false,
+          "isEncoded": false,
+          "items": [
+            {
+              "_id": "666978626179710000054001",
+              "_tpl": "5449016a4bdc2d6f028b456f",
+              "upd": {
+                "StackObjectsCount": 200000
+              }
+            }
+          ],
+          "target": "666978626179710000054001",
+          "value": 200000
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000053004",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Item",
+          "findInRaid": true,
+          "isEncoded": false,
+          "items": [
+            {
+              "_id": "666978626179710000054002",
+              "_tpl": "5780cf7f2459777de4559322",
+              "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": true
+              }
+            }
+          ],
+          "target": "666978626179710000054002",
+          "value": 1
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000053005",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Skill",
+          "target": "Melee",
+          "value": 500
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000053006",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Item",
+          "findInRaid": true,
+          "isEncoded": false,
+          "items": [
+            {
+              "_id": "666978626179710000054003",
+              "_tpl": "5bc9c377d4351e3bac12251b",
+              "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": true
+              }
+            },
+            {
+              "_id": "666978626179710000054004",
+              "_tpl": "5bc9c377d4351e3bac12251b",
+              "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": true
+              }
+            }
+          ],
+          "target": "666978626179710000054004",
+          "value": 2
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000053007",
+          "isHidden": false,
+          "unknown": false,
+          "type": "Item",
+          "findInRaid": true,
+          "isEncoded": false,
+          "items": [
+            {
+              "_id": "666978626179710000054005",
+              "_tpl": "6389c8c5dbfd5e4b95197e6b",
+              "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": true
+              }
+            }
+          ],
+          "target": "666978626179710000054005",
+          "value": 1
+        },
+        {
+          "availableInGameEditions": [],
+          "gameMode": [
+            "regular",
+            "pve"
+          ],
+          "id": "666978626179710000053008",
+          "isHidden": false,
+          "unknown": true,
+          "type": "Item",
+          "findInRaid": true,
+          "isEncoded": false,
+          "items": [
+            {
+              "_id": "666978626179710000054006",
+              "_tpl": "57347d3d245977448f7b7f61",
+              "upd": {
+                "StackObjectsCount": 1,
+                "SpawnedInSession": true
+              }
+            }
+          ],
+          "target": "666978626179710000054006",
+          "value": 1
+        }
+      ]
+    },
+    "secretQuest": false,
+    "side": "Pmc",
+    "startedMessageText": "666978626179710000050000 startedMessageText",
+    "status": 0,
+    "successMessageText": "666978626179710000050000 successMessageText",
+    "traderId": "5c0647fdd443bc2504c2d371",
+    "type": "Elimination"
+  }
+]

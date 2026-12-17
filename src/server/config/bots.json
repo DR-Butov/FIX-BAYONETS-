@@ -1,0 +1,4 @@
+{
+  // Chance, in percent, that a bot rifle with a bayonet lug spawns with its bayonet fixed.
+  "bayonetChancePercent": 10
+}

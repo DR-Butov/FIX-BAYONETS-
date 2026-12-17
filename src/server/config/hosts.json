@@ -1,0 +1,112 @@
+{
+  "hosts": [
+    {
+      "host": "5bf3e03b0db834001d2c4a9c",
+      "bayonet": "5bffdc370db834001d23eca8",
+      "comment": "Kalashnikov AK-74 5.45x39 assault rifle + 6Kh5"
+    },
+    {
+      "host": "5644bd2b4bdc2d3b4c8b4572",
+      "bayonet": "5bffdc370db834001d23eca8",
+      "comment": "Kalashnikov AK-74N 5.45x39 assault rifle + 6Kh5"
+    },
+    {
+      "host": "5ac4cd105acfc40016339859",
+      "bayonet": "5bffdc370db834001d23eca8",
+      "comment": "Kalashnikov AK-74M 5.45x39 assault rifle + 6Kh5"
+    },
+    {
+      "host": "5bf3e0490db83400196199af",
+      "bayonet": "5bffdc370db834001d23eca8",
+      "comment": "Kalashnikov AKS-74 5.45x39 assault rifle + 6Kh5"
+    },
+    {
+      "host": "5ab8e9fcd8ce870019439434",
+      "bayonet": "5bffdc370db834001d23eca8",
+      "comment": "Kalashnikov AKS-74N 5.45x39 assault rifle + 6Kh5"
+    },
+    {
+      "host": "59d6088586f774275f37482f",
+      "bayonet": "5bffdc370db834001d23eca8",
+      "comment": "Kalashnikov AKM 7.62x39 assault rifle + 6Kh5"
+    },
+    {
+      "host": "5a0ec13bfcdbcb00165aa685",
+      "bayonet": "5bffdc370db834001d23eca8",
+      "comment": "Kalashnikov AKMN 7.62x39 assault rifle + 6Kh5"
+    },
+    {
+      "host": "59ff346386f77477562ff5e2",
+      "bayonet": "5bffdc370db834001d23eca8",
+      "comment": "Kalashnikov AKMS 7.62x39 assault rifle + 6Kh5"
+    },
+    {
+      "host": "5abcbc27d8ce8700182eceeb",
+      "bayonet": "5bffdc370db834001d23eca8",
+      "comment": "Kalashnikov AKMSN 7.62x39 assault rifle + 6Kh5"
+    },
+    {
+      "host": "5ac66cb05acfc40198510a10",
+      "bayonet": "5bffdc370db834001d23eca8",
+      "comment": "Kalashnikov AK-101 5.56x45 assault rifle + 6Kh5"
+    },
+    {
+      "host": "5ac66d2e5acfc43b321d4b53",
+      "bayonet": "5bffdc370db834001d23eca8",
+      "comment": "Kalashnikov AK-103 7.62x39 assault rifle + 6Kh5"
+    },
+    {
+      "host": "6499849fc93611967b034949",
+      "bayonet": "5bffdc370db834001d23eca8",
+      "comment": "Kalashnikov AK-12 5.45x39 assault rifle + 6Kh5"
+    },
+    {
+      "host": "689166b6c2d6fa42e7044756",
+      "bayonet": "5bffdc370db834001d23eca8",
+      "comment": "Kalashnikov AK-308 7.62x51 assault rifle (WTT-Content Backport) + 6Kh5",
+      "optional": true
+    },
+    {
+      "host": "628b5638ad252a16da6dd245",
+      "bayonet": "5bffdc370db834001d23eca8",
+      "comment": "SAG AK-545 5.45x39 carbine + 6Kh5"
+    },
+    {
+      "host": "59e6687d86f77411d949b251",
+      "bayonet": "5bffdc370db834001d23eca8",
+      "comment": "Molot Arms VPO-209 .366 TKM carbine + 6Kh5"
+    },
+    {
+      "host": "59e6152586f77473dc057aa1",
+      "bayonet": "5bffdc370db834001d23eca8",
+      "comment": "Molot Arms VPO-136 Vepr-KM 7.62x39 carbine + 6Kh5"
+    },
+    {
+      "host": "5ae30e795acfc408fb139a0b",
+      "bayonet": "54491bb74bdc2d09088b4567",
+      "comment": "M4A1 front sight with gas block + ER Fulcrum"
+    },
+    {
+      "host": "622b38c56762c718e457e246",
+      "bayonet": "54491bb74bdc2d09088b4567",
+      "comment": "HK G36 5.56x45 480mm barrel + ER Fulcrum"
+    },
+    {
+      "host": "62e7c7f3c34ea971710c32fc",
+      "bayonet": "54491bb74bdc2d09088b4567",
+      "comment": "Steyr AUG A1 5.56x45 20 inch barrel + ER Fulcrum"
+    },
+    {
+      "host": "634f02331f9f536910079b51",
+      "bayonet": "6669786261796f6e6574736b",
+      "comment": "SKS TOZ 520mm barrel + SKS needle bayonet",
+      "suppressorsAllowed": true
+    },
+    {
+      "host": "634eff66517ccc8a960fc735",
+      "bayonet": "6669786261796f6e6574736b",
+      "comment": "SKS Molot 520mm barrel + SKS needle bayonet",
+      "suppressorsAllowed": true
+    }
+  ]
+}
